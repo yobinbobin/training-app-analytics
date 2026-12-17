@@ -1,0 +1,2 @@
+-r requirements.txt
+dagster==1.10.21

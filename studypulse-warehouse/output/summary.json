@@ -3,10 +3,10 @@
   "students": 3000,
   "raw_events": 18135,
   "quality": {
-    "unknown_type": 1,
     "orphan": 1,
-    "valid": 18130,
-    "replay": 3
+    "replay": 3,
+    "unknown_type": 1,
+    "valid": 18130
   },
   "observed": 2775,
   "retained": 1239,
