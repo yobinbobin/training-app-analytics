@@ -1,0 +1,372 @@
+{
+  "dataset": "synthetic; seed 2077",
+  "students": 3000,
+  "raw_events": 18135,
+  "quality": {
+    "unknown_type": 1,
+    "orphan": 1,
+    "valid": 18130,
+    "replay": 3
+  },
+  "observed": 2775,
+  "retained": 1239,
+  "retention_pct": 44.65,
+  "cohort_channel_rows": 42,
+  "dbt_tests_per_run": [
+    12,
+    12,
+    12
+  ],
+  "cohorts": [
+    {
+      "cohort_week": "2026-07-20",
+      "channel": "Referral",
+      "enrolled": 57,
+      "activated": 40,
+      "observed": 57,
+      "retained": 24
+    },
+    {
+      "cohort_week": "2026-07-20",
+      "channel": "Social",
+      "enrolled": 54,
+      "activated": 38,
+      "observed": 54,
+      "retained": 20
+    },
+    {
+      "cohort_week": "2026-07-20",
+      "channel": "University",
+      "enrolled": 99,
+      "activated": 75,
+      "observed": 99,
+      "retained": 44
+    },
+    {
+      "cohort_week": "2026-07-27",
+      "channel": "Referral",
+      "enrolled": 66,
+      "activated": 51,
+      "observed": 66,
+      "retained": 38
+    },
+    {
+      "cohort_week": "2026-07-27",
+      "channel": "Social",
+      "enrolled": 57,
+      "activated": 37,
+      "observed": 57,
+      "retained": 16
+    },
+    {
+      "cohort_week": "2026-07-27",
+      "channel": "University",
+      "enrolled": 112,
+      "activated": 96,
+      "observed": 112,
+      "retained": 60
+    },
+    {
+      "cohort_week": "2026-08-03",
+      "channel": "Referral",
+      "enrolled": 73,
+      "activated": 50,
+      "observed": 73,
+      "retained": 25
+    },
+    {
+      "cohort_week": "2026-08-03",
+      "channel": "Social",
+      "enrolled": 48,
+      "activated": 31,
+      "observed": 48,
+      "retained": 10
+    },
+    {
+      "cohort_week": "2026-08-03",
+      "channel": "University",
+      "enrolled": 105,
+      "activated": 79,
+      "observed": 105,
+      "retained": 51
+    },
+    {
+      "cohort_week": "2026-08-10",
+      "channel": "Referral",
+      "enrolled": 56,
+      "activated": 41,
+      "observed": 56,
+      "retained": 22
+    },
+    {
+      "cohort_week": "2026-08-10",
+      "channel": "Social",
+      "enrolled": 46,
+      "activated": 31,
+      "observed": 46,
+      "retained": 16
+    },
+    {
+      "cohort_week": "2026-08-10",
+      "channel": "University",
+      "enrolled": 108,
+      "activated": 86,
+      "observed": 108,
+      "retained": 59
+    },
+    {
+      "cohort_week": "2026-08-17",
+      "channel": "Referral",
+      "enrolled": 69,
+      "activated": 52,
+      "observed": 69,
+      "retained": 32
+    },
+    {
+      "cohort_week": "2026-08-17",
+      "channel": "Social",
+      "enrolled": 34,
+      "activated": 30,
+      "observed": 34,
+      "retained": 8
+    },
+    {
+      "cohort_week": "2026-08-17",
+      "channel": "University",
+      "enrolled": 91,
+      "activated": 73,
+      "observed": 91,
+      "retained": 45
+    },
+    {
+      "cohort_week": "2026-08-24",
+      "channel": "Referral",
+      "enrolled": 60,
+      "activated": 46,
+      "observed": 60,
+      "retained": 31
+    },
+    {
+      "cohort_week": "2026-08-24",
+      "channel": "Social",
+      "enrolled": 45,
+      "activated": 27,
+      "observed": 45,
+      "retained": 14
+    },
+    {
+      "cohort_week": "2026-08-24",
+      "channel": "University",
+      "enrolled": 112,
+      "activated": 81,
+      "observed": 112,
+      "retained": 47
+    },
+    {
+      "cohort_week": "2026-08-31",
+      "channel": "Referral",
+      "enrolled": 62,
+      "activated": 47,
+      "observed": 62,
+      "retained": 31
+    },
+    {
+      "cohort_week": "2026-08-31",
+      "channel": "Social",
+      "enrolled": 42,
+      "activated": 33,
+      "observed": 42,
+      "retained": 23
+    },
+    {
+      "cohort_week": "2026-08-31",
+      "channel": "University",
+      "enrolled": 116,
+      "activated": 87,
+      "observed": 116,
+      "retained": 59
+    },
+    {
+      "cohort_week": "2026-09-07",
+      "channel": "Referral",
+      "enrolled": 55,
+      "activated": 40,
+      "observed": 55,
+      "retained": 26
+    },
+    {
+      "cohort_week": "2026-09-07",
+      "channel": "Social",
+      "enrolled": 48,
+      "activated": 33,
+      "observed": 48,
+      "retained": 15
+    },
+    {
+      "cohort_week": "2026-09-07",
+      "channel": "University",
+      "enrolled": 111,
+      "activated": 83,
+      "observed": 111,
+      "retained": 51
+    },
+    {
+      "cohort_week": "2026-09-14",
+      "channel": "Referral",
+      "enrolled": 73,
+      "activated": 59,
+      "observed": 73,
+      "retained": 39
+    },
+    {
+      "cohort_week": "2026-09-14",
+      "channel": "Social",
+      "enrolled": 40,
+      "activated": 32,
+      "observed": 40,
+      "retained": 12
+    },
+    {
+      "cohort_week": "2026-09-14",
+      "channel": "University",
+      "enrolled": 93,
+      "activated": 63,
+      "observed": 93,
+      "retained": 37
+    },
+    {
+      "cohort_week": "2026-09-21",
+      "channel": "Referral",
+      "enrolled": 66,
+      "activated": 45,
+      "observed": 66,
+      "retained": 27
+    },
+    {
+      "cohort_week": "2026-09-21",
+      "channel": "Social",
+      "enrolled": 37,
+      "activated": 24,
+      "observed": 37,
+      "retained": 11
+    },
+    {
+      "cohort_week": "2026-09-21",
+      "channel": "University",
+      "enrolled": 105,
+      "activated": 82,
+      "observed": 105,
+      "retained": 51
+    },
+    {
+      "cohort_week": "2026-09-28",
+      "channel": "Referral",
+      "enrolled": 66,
+      "activated": 46,
+      "observed": 66,
+      "retained": 27
+    },
+    {
+      "cohort_week": "2026-09-28",
+      "channel": "Social",
+      "enrolled": 42,
+      "activated": 32,
+      "observed": 42,
+      "retained": 16
+    },
+    {
+      "cohort_week": "2026-09-28",
+      "channel": "University",
+      "enrolled": 86,
+      "activated": 57,
+      "observed": 86,
+      "retained": 34
+    },
+    {
+      "cohort_week": "2026-10-05",
+      "channel": "Referral",
+      "enrolled": 60,
+      "activated": 52,
+      "observed": 60,
+      "retained": 36
+    },
+    {
+      "cohort_week": "2026-10-05",
+      "channel": "Social",
+      "enrolled": 45,
+      "activated": 32,
+      "observed": 45,
+      "retained": 12
+    },
+    {
+      "cohort_week": "2026-10-05",
+      "channel": "University",
+      "enrolled": 101,
+      "activated": 80,
+      "observed": 101,
+      "retained": 53
+    },
+    {
+      "cohort_week": "2026-10-12",
+      "channel": "Referral",
+      "enrolled": 70,
+      "activated": 56,
+      "observed": 70,
+      "retained": 38
+    },
+    {
+      "cohort_week": "2026-10-12",
+      "channel": "Social",
+      "enrolled": 53,
+      "activated": 40,
+      "observed": 53,
+      "retained": 19
+    },
+    {
+      "cohort_week": "2026-10-12",
+      "channel": "University",
+      "enrolled": 112,
+      "activated": 88,
+      "observed": 112,
+      "retained": 60
+    },
+    {
+      "cohort_week": "2026-10-19",
+      "channel": "Referral",
+      "enrolled": 56,
+      "activated": 43,
+      "observed": 0,
+      "retained": 0
+    },
+    {
+      "cohort_week": "2026-10-19",
+      "channel": "Social",
+      "enrolled": 58,
+      "activated": 48,
+      "observed": 0,
+      "retained": 0
+    },
+    {
+      "cohort_week": "2026-10-19",
+      "channel": "University",
+      "enrolled": 111,
+      "activated": 87,
+      "observed": 0,
+      "retained": 0
+    }
+  ],
+  "postgres_plans": {
+    "plain": {
+      "scan": "Seq Scan",
+      "hits": 192,
+      "reads": 0,
+      "matched": 21
+    },
+    "indexed": {
+      "scan": "Index Only Scan",
+      "hits": 1,
+      "reads": 3,
+      "matched": 21
+    }
+  }
+}

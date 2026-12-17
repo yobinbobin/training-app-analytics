@@ -1,0 +1,26 @@
+version: 2
+models:
+  - name: event_audit
+    description: One ingestion outcome per delivery, including quarantined records.
+    columns:
+      - name: delivery_id
+        tests: [unique, not_null]
+      - name: outcome
+        tests: [not_null]
+  - name: fct_events
+    description: One validated event per unambiguous event ID.
+    columns:
+      - name: event_id
+        tests: [unique, not_null]
+  - name: learner_activity
+    description: One row per learner, including those with no activity.
+    columns:
+      - name: student_id
+        tests: [unique, not_null]
+  - name: mart_retention
+    description: Weekly enrolment cohorts split by acquisition channel.
+    columns:
+      - name: cohort_week
+        tests: [not_null]
+      - name: channel
+        tests: [not_null]

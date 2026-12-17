@@ -1,0 +1,9 @@
+name: studypulse_warehouse
+version: 1.0.0
+profile: studypulse
+config-version: 2
+models:
+  studypulse_warehouse:
+    +materialized: table
+vars:
+  observation_cutoff: '2026-11-01 23:59:59'
